@@ -29,7 +29,7 @@ South Asian Scripts
  * Sinhala
  * Divehi
 
-South East Asian Scripts
+South-East Asian Scripts
  * Burmese
  * Thai
  * Lao
