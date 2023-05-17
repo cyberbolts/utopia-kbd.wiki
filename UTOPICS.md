@@ -60,7 +60,7 @@ Each block will be documented separately on this wiki.
 
 # UTOPICS Codepoint Notation
 
-The standard way to notate a codepoint in UTOPICS is as 'X.Y', where X is the block number, and Y is the _position_ of the codepoint (starting at 0, up to a maximum of 93) within that block. X and Y are both decimal numbers, not hex. Y can be one or two digits.
+The standard way to notate a codepoint in UTOPICS is as _X.Y_, where X is the block number, and Y is the position of the codepoint (starting at 0, up to a maximum of 93) within that block. X and Y are both decimal numbers, not hex. Y can be one or two digits.
 
 So the tenth character in the Greek block is written as 5.9 (or 5.09), and the twelfth character in the Armenian block is 6.11.
 
