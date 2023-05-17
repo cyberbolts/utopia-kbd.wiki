@@ -66,17 +66,15 @@ So the tenth character in the Greek block is written as 5.9 (or 5.09), and the t
 
 This notation is for the convenience of humans, not machines. It's designed to be easy to type on a numeric keypad (for Alt-key entry), and to be distinct from the notation used for ASCII or Unicode codepoints.
 
-# UTOPICS Binary Encoding
+# UTOPICS Binary Representation
 
-When used in a binary data stream, UTOPICS codepoints are encoded as follows.
+When used in a binary data stream, a UTOPICS codepoint X.Y is encoded as follows.
 
-* Codepoints in Block 0 are encoded as a single-byte, equal to 0x21 + the position of the codepoint within the block (from 0 to 93). This gives a value identical to ASCII.
+* Codepoints in Block 0 are encoded as a single-byte, equal to 0x21 + Y. This gives a value identical to ASCII.
 * Codepoints in blocks 1 to 94 are encoded as a sequence of three bytes. The first byte is 0xFE. The second byte is 0x9F + X. (X is from 1 to 94, giving a byte from 0xA0 to 0xFD.) The third byte is 0xA0 + Y. (Y is from 0 to 93, giving a byte from 0xA0 to 0xFD.)
 * Codepoints in blocks 95 to 188 are encoded as a sequence of three bytes. The first byte is 0xFF. The second byte is 0x9F + X - 94. (X is from 95 to 188, giving a byte from 0xA0 to 0xFD.) The third byte is 0xA0 + Y. (Y is from 0 to 93, giving a byte from 0xA0 to 0xFD.)
 
 This is the only normatively correct way to represent UTOPICS in binary. There are no 32-bit, 16-bit, big-endian, or little-endian versions.
-
-If three bytes sounds like quite a lot of data to encode one character, well that's the price of UTF-8 compatibility.
 
 # The Utopia data stream
 
