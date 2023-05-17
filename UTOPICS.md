@@ -11,49 +11,49 @@ Blocks 138-187 are reserved for future expansion.
 Block 188 contains control characters and other special characters that are not part of any particular writing system.
 
 # Roadmap
-Block 0 - ASCII
-Block 1 - General Punctuation & Symbols
-Block 2 - European Latin
-Blocks 3 & 4 - Cyrillic
-Block 5 - Greek
-Block 6 - Armenian
-Block 7 - Georgian
-Blocks 8 & 9 - Arabic / Perso-Arabic
-Block 10 - Hebrew
-Block 11 - Syriac
-Block 12 - Thaana (Divehi)
-Block 13 - Bengali / Assamese
-Blocks 14 & 15 - Devanagari 
-Block 16 - Gurmurkhi
-Block 17 - Gujarati
-Block 18 - Oriya
-Block 19 - Telegu
-Block 20 - Malayalam
-Block 21 - Kannada
-Block 22 - Tamil
-Block 23 - Sinhala
-Block 24 - Burmese
-Block 25 - Thai
-Block 26 - Lao
-Blocks 27 & 28 - Khmer
-Block 29 - Tibetan
-Block 30 - Mongolian
-Blocks 31 & 32 - Hangul Jamo
-Block 33 - Hirigana
-Block 34 - Katakana
-Blocks 35-108 - Hanzi / Kanji
-Block 109 - Bopomofo & Pinyin
-Block 110 - Vietnamese Latin
-Blocks 111 & 112 - African Latin
-Block 113 - Coptic
-Block 114 - Tifinagh
-Blocks 115-119 - Ethiopic (Ge'ez)
-Blocks 120-123 - Vai
-Blocks 124 & 125 - N'Ko
-Block 126 - Cherokee
-Block 127 - Canadian Aboriginal Syllabics
-Blocks 128-137 - Private Use Area (PUA)
-Blocks 138-187 - Reserved for future expansion
+Block 0 - ASCII  
+Block 1 - General Punctuation & Symbols  
+Block 2 - European Latin  
+Blocks 3 & 4 - Cyrillic  
+Block 5 - Greek  
+Block 6 - Armenian  
+Block 7 - Georgian  
+Blocks 8 & 9 - Arabic / Perso-Arabic  
+Block 10 - Hebrew  
+Block 11 - Syriac  
+Block 12 - Thaana (Divehi)  
+Block 13 - Bengali / Assamese  
+Blocks 14 & 15 - Devanagari  
+Block 16 - Gurmurkhi  
+Block 17 - Gujarati  
+Block 18 - Oriya  
+Block 19 - Telegu  
+Block 20 - Malayalam  
+Block 21 - Kannada  
+Block 22 - Tamil  
+Block 23 - Sinhala  
+Block 24 - Burmese  
+Block 25 - Thai  
+Block 26 - Lao  
+Blocks 27 & 28 - Khmer  
+Block 29 - Tibetan  
+Block 30 - Mongolian  
+Blocks 31 & 32 - Hangul Jamo  
+Block 33 - Hirigana  
+Block 34 - Katakana  
+Blocks 35-108 - Hanzi / Kanji  
+Block 109 - Bopomofo & Pinyin  
+Block 110 - Vietnamese Latin  
+Blocks 111 & 112 - African Latin  
+Block 113 - Coptic  
+Block 114 - Tifinagh  
+Blocks 115-119 - Ethiopic (Ge'ez)  
+Blocks 120-123 - Vai  
+Blocks 124 & 125 - N'Ko  
+Block 126 - Cherokee  
+Block 127 - Canadian Aboriginal Syllabics  
+Blocks 128-137 - Private Use Area (PUA)  
+Blocks 138-187 - Reserved for future expansion  
 Block 188 - Specials
 
 Each block will be documented separately on this wiki.
