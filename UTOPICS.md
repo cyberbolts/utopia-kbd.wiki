@@ -66,8 +66,6 @@ So the tenth character in the Greek block is written as 5.9 (or 5.09), and the t
 
 This notation is for the convenience of humans, not machines. It's designed to be easy to type on a numeric keypad (for Alt-key entry), and to be distinct from the notation used for ASCII or Unicode codepoints.
 
-(This notation doesn't include the C0 & C1 control characters, SP (space), or DEL, which can be notated with their usual abbreviations.)
-
 # UTOPICS Binary Encoding
 
 When used in a binary data stream, UTOPICS codepoints are encoded as follows.
