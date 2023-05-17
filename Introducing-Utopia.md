@@ -59,9 +59,9 @@ American Scripts
 * Support for displaying bidirectional text
 * Support for bidirectional cursor handling
 * Support for displaying characters of different widths
-* Support for contextual forms
+* Support for overlaid characters (multiple characters appearing in one cell)
+* Support for contextual character input
 * Support for Chinese and Japanese input methods
-* Expanded support for diacritics
 
 # Why? 
 
