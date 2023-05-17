@@ -108,8 +108,8 @@ Note that UTF-8 is not "C1 clean", meaning that UTF-8 sequences can include byte
 However, with proper UTF-8 decoding, C1 control characters can be distinguished from UTF-8 sequences, because the start byte of a UTF-8 sequence will never be the same as a C1 control character.
 
 Note that:
- * UTOPICS sequences always starts with 0xFE or 0xFF.
+ * UTOPICS sequences always start with 0xFE or 0xFF.
  * The bytes 0xFE and 0xFF are not used in UTF-8, so there can be no confusion between UTOPICS sequences and UTF-8 sequences.
  * The bytes 0xFE and 0xFF never appear as the second or third byte of a UTOPICS sequence. So the start of a UTOPICS sequence can always be distinguished from the middle of a UTOPICS sequence.
  * When the bytes 0x00-0x7F appear in a Utopia data stream, they always represent the same value they would represent in ASCII.
- * When the bytes 0x80-0x9F appear in a Pure Utopia sequence, they always represent C1 control characters. In a Mixed Utopia stream, they could represent C1 control characters or they could represent continuation (non-start) bytes in UTF-8 sequences, so proper UTF-8 decoding is required to disambiguate them.
+ * In a Pure Utopia data stream, the bytes 0x80-0x9F always represent C1 control characters. In a Mixed Utopia data stream, they could represent C1 control characters or they could represent continuation (non-start) bytes in UTF-8 sequences, so proper UTF-8 decoding is required to disambiguate them.
