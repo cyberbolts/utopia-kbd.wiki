@@ -2,7 +2,7 @@ Utopia is a project to add support for many of the world's writing systems to th
 
 # Language Support
 
-Utopia will support the following writing systems.
+Utopia 1.0 will support the following writing systems.
 
 European Scripts
  * Latin
